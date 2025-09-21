@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+ <body>
+  <!-- header -->
+    <div class="container">
+      <header>
+        <a href="" class="logo">Portfolio</a>
+        <i class=" icon ri-menu-line menu-toggle"></i>
+
+        <!-- navigation section -->
+        <nav class="navbar">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html" class="about">About</a>
+          
+          <a href="projects.html" class="project">Projects</a
+          ><a href="contact.html" class="contact">Contact</a>
+        </header></nav>
+        <!-- section -->
+        <section class="home">
+          <div class="home-details">
+            <h1 style="text-align: center;">My Projects</h1>
+           <br>
+           <!-- personal details -->
+            <p>
+                Here are some of the projects I've worked on recently:<br>
+
+<br>                <b>PortfolioWebsite</b>:https://www.github.com/soosan94sm .A personal portfolio website showcasing my skills, projects, and experience. Built using HTML, CSS, and JavaScript.
+  <br>
+<br><b>E-commerce Website</b>:https://www.github.com/soosan94sm .An online store where users can browse and purchase products. Built using React for the frontend and Node.js for the backend.
+ <br> <br>
+<b>Blog Platform</b>:https://www.github.com/soosan94sm .A blogging platform that allows users to create and share blog posts. Built using Django for the backend and Bootstrap for the frontend.          
+</p>
+            </ul>
+            
+            <div class="download-social">
+              <a href="#" class="btn">DownloadCV</a>
+                <a href="#" target="_blank"><i class="ri-github-fill"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-linkedin-fill"></i></a>
+          
+            </div>
+          </div>
+          <div class="home-image">
+            <img class="img-box" src="images/8411 a.jpg" alt="Home Image" />
+
+          </div>
+        </section>
+      
+    </div>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navbar = document.querySelector(".navbar");
+
+      menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

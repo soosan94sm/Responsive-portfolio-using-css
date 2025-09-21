@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+ <body>
+    <div class="container">
+        <!-- header -->
+      <header>
+        <a href="" class="logo">Portfolio</a>
+        <i class=" icon ri-menu-line menu-toggle"></i>
+
+        <!-- navigation section -->
+        <nav class="navbar">
+          <a href="/index.html" class="active">Home</a>
+          <a href="about.html" class="about">About</a>
+          
+          <a href="/projects.html" class="project">Projects</a
+          ><a href="/contact.html" class="contact">Contact</a>
+        </header></nav>
+        <!-- section -->
+        <section class="home">
+          <div class="home-details">
+            <h1 style="text-align: center;">About Me</h1>
+           <br>
+            <p>
+                I am an enthusiastic and dedicated Web Developer with a strong foundation in both frontend and backend technologies. Skilled at building efficient, user-friendly, and scalable applications, I bring creativity, problem-solving, and commitment to every project I work on.
+
+
+I hold a B.E. in Computer Science and Engineering (2016) from Maria Engineering College, Attoor, Tamil Nadu with 74%. I have also completed a PGDCA (2013), and consistently performed well in academics, securing 74% in Higher Secondary (2012) and 88% in SSLC (2010).
+
+Passionate about technology, I am continuously learning and upgrading my skills to become a proficient full-stack developer.
+
+</p>
+            </ul>
+            
+            <div class="download-social">
+              <a href="#" class="btn">DownloadCV</a>
+                <a href="https://www.github.com/soosan94sm" target="_blank"><i class="ri-github-fill"></i></a>
+                <a href="https://www.google.com/"><i class="ri-instagram-line"></i></a>
+                <a href=""><i class="ri-linkedin-fill"></i></a>
+          
+            </div>
+          </div>
+          <div class="home-image">
+            <img class="img-box" src="images/8411 a.jpg" alt="Home Image" />
+
+          </div>
+        </section>
+      
+    </div>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navbar = document.querySelector(".navbar");
+
+      menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
